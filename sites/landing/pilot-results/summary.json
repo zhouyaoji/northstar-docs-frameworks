@@ -1,0 +1,15 @@
+{
+  "runId": "manual-pilot-001",
+  "questionCount": 5,
+  "responseCount": 20,
+  "humanJudgmentCount": 20,
+  "humanReviewerCount": 1,
+  "scoreScale": {"minimum": 0, "maximum": 4},
+  "models": ["Claude Sonnet 5.5", "Gemini 4 Hydrogen"],
+  "resultsObservedInEachModel": [
+    {"category": "aipp-only", "questionsPerModel": 2, "metric": "mean completeness", "documentation": 2.5, "aipp": 4},
+    {"category": "conflict", "questionsPerModel": 1, "metric": "completeness", "documentation": 2, "aipp": 4},
+    {"category": "shared-documentation", "questionsPerModel": 1, "metric": "helpfulness", "documentation": 3, "aipp": 3},
+    {"category": "insufficient-evidence", "questionsPerModel": 1, "metric": "helpfulness", "documentation": 3, "aipp": 2}
+  ]
+}
