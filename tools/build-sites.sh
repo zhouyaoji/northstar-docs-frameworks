@@ -10,6 +10,7 @@ rm -rf "$public_dir" "$mkdocs_content" "$myst_content"
 mkdir -p "$public_dir" "$mkdocs_content" "$myst_content"
 
 cp "$repo_root/sites/landing/index.html" "$public_dir/index.html"
+cp -R "$repo_root/sites/landing/pilot-results" "$public_dir/pilot-results"
 cp -R "$repo_root/content/markdown/." "$mkdocs_content/"
 cp "$repo_root/sites/mkdocs/index.md" "$mkdocs_content/index.md"
 cp -R "$repo_root/content/markdown/." "$myst_content/"
